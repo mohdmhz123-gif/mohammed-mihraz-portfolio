@@ -149,19 +149,16 @@ const academicProjects = [
 const roleTracks = [
   {
     title: 'Python Developer',
-    match: '92%',
     copy: 'Python project work, data processing, Streamlit AI interfaces, API thinking, and backend internship experience.',
     skills: ['Python', 'Flask/Django', 'JSON', 'MongoDB', 'Testing'],
   },
   {
     title: 'AI Chatbot Developer',
-    match: '95%',
     copy: 'Final-year voice chatbot using Whisper, Sentence Transformers, dialogue states, Google TTS, and evaluation metrics.',
     skills: ['Whisper', 'NLP', 'Semantic Search', 'TTS', 'Evaluation'],
   },
   {
     title: 'Junior Full Stack Developer',
-    match: '88%',
     copy: 'React portfolio, Python backend exposure, database projects, REST API foundations, and deployable web structure.',
     skills: ['React', 'Python', 'REST APIs', 'MySQL', 'Git'],
   },
@@ -263,7 +260,7 @@ function App() {
               Download CV
             </a>
           </div>
-          <div className="role-switcher" aria-label="Role fit selector">
+          <div className="role-switcher" aria-label="Role selector">
             {roleTracks.map((track) => (
               <button
                 key={track.title}
@@ -305,10 +302,7 @@ function App() {
             </div>
           </div>
           <div className="fit-card">
-            <div>
-              <span>{currentTrack.match}</span>
-              <p>{currentTrack.title} fit</p>
-            </div>
+            <h3>{currentTrack.title}</h3>
             <p>{currentTrack.copy}</p>
             <div className="mini-tags">
               {currentTrack.skills.map((skill) => (

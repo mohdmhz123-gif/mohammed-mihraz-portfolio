@@ -315,18 +315,6 @@
         background: rgba(255, 255, 255, 0.56);
       }
 
-      .console-score {
-        display: block;
-        color: var(--lime);
-        font-size: clamp(3.5rem, 9vw, 7rem);
-        line-height: 0.9;
-        font-weight: 950;
-      }
-
-      body.dark .console-score {
-        color: #101316;
-      }
-
       .console h2 {
         margin: 0.7rem 0;
         font-size: clamp(1.6rem, 4vw, 3rem);
@@ -662,8 +650,7 @@
               <span>Portfolio OS</span>
             </div>
             <div class="console" id="fitCard">
-              <span class="console-score">95%</span>
-              <h2>AI Chatbot Developer fit</h2>
+              <h2>AI Chatbot Developer</h2>
               <p>
                 Final-year voice chatbot using Whisper, Sentence Transformers, dialogue states,
                 Google TTS, and evaluation metrics.
@@ -836,22 +823,19 @@
     <script>
       const roleData = {
         python: {
-          score: "92%",
-          title: "Python Developer fit",
+          title: "Python Developer",
           copy:
             "Python project work, data processing, Streamlit AI interfaces, API thinking, and backend internship experience.",
           tags: ["Python", "Flask/Django", "JSON", "MongoDB", "Testing"],
         },
         chatbot: {
-          score: "95%",
-          title: "AI Chatbot Developer fit",
+          title: "AI Chatbot Developer",
           copy:
             "Final-year voice chatbot using Whisper, Sentence Transformers, dialogue states, Google TTS, and evaluation metrics.",
           tags: ["Whisper", "NLP", "Semantic Search", "TTS", "Evaluation"],
         },
         fullstack: {
-          score: "88%",
-          title: "Junior Full Stack fit",
+          title: "Junior Full Stack",
           copy:
             "React portfolio, Python backend exposure, database projects, REST API foundations, and deployable web structure.",
           tags: ["React", "Python", "REST APIs", "MySQL", "Git"],
@@ -892,7 +876,6 @@
         button.classList.add("active");
         const data = roleData[button.dataset.role];
         document.getElementById("fitCard").innerHTML = `
-          <span class="console-score">${data.score}</span>
           <h2>${data.title}</h2>
           <p>${data.copy}</p>
           <div class="console-tags">${data.tags.map((tag) => `<span>${tag}</span>`).join("")}</div>
