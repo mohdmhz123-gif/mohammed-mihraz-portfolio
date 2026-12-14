@@ -43,7 +43,7 @@ const projectReportPath = '/AI_Voice_Chatbot_Final_Project.pdf';
 const emailUrl = 'mailto:maazmohammed626@gmail.com';
 const linkedInUrl =
   'https://www.linkedin.com/in/mohammed-mihraz-kuzhivetti-nhalil-0a5110292';
-const githubUrl = 'https://github.com/maazmohammed626-ctrl';
+const githubUrl = 'https://github.com/mohdmhz123-gif';
 
 const projectMetrics = [
   { value: '100%', label: 'intent classification accuracy in predefined testing' },
@@ -97,7 +97,7 @@ const academicProjects = [
       'Used SQL in R, ggplot2 visualisation, Python cleaning and feature engineering, plus MongoDB document modelling with PyMongo CRUD and indexing.',
     stack: ['SQL', 'R', 'Python', 'MongoDB', 'PyMongo', 'ggplot2'],
     report: '/Database_Analytics_Assessment.pdf',
-    repo: 'https://github.com/maazmohammed626-ctrl/northstar-database-analytics',
+    repo: 'https://github.com/mohdmhz123-gif/northstar-database-analytics',
   },
   {
     name: 'Machine Learning Coursework Portfolio',

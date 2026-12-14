@@ -39,7 +39,7 @@ Works well with Vercel, Netlify, GitHub Pages, or any static hosting provider.
 
 - Email: `maazmohammed626@gmail.com`
 - LinkedIn: `https://www.linkedin.com/in/mohammed-mihraz-kuzhivetti-nhalil-0a5110292`
-- GitHub: `https://github.com/maazmohammed626-ctrl`
+- GitHub: `https://github.com/mohdmhz123-gif`
 
 ## Downloadable Assets
 
