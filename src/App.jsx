@@ -44,6 +44,7 @@ const emailUrl = 'mailto:maazmohammed626@gmail.com';
 const linkedInUrl =
   'https://www.linkedin.com/in/mohammed-mihraz-kuzhivetti-nhalil-0a5110292';
 const githubUrl = 'https://github.com/mohdmhz123-gif';
+const chatbotRepoUrl = 'https://github.com/mohdmhz123-gif/voice-chatbot';
 
 const projectMetrics = [
   { value: '100%', label: 'intent classification accuracy in predefined testing' },
@@ -398,7 +399,7 @@ function App() {
               <Download size={18} />
               Project Report
             </a>
-            <a className="button secondary" href={githubUrl} target="_blank" rel="noreferrer">
+            <a className="button secondary" href={chatbotRepoUrl} target="_blank" rel="noreferrer">
               <Github size={18} />
               GitHub
               <ArrowUpRight size={16} />
